@@ -1,3 +1,5 @@
+https://www.youtube.com/watch?v=NM8XwKw-d7k
+
 # EDA INTEGRAION USING LLM FRAMEWORK USING
 - OLLAMA || - MISTRAL AI || - GRADIO UI
 
